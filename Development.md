@@ -1,6 +1,23 @@
+# Development
+
+This page describes how to develop the **Seshat** library.
+
+
 ## Requirements
 
 TODO
+
+
+## JSON
+
+Seshat using Unicode Character Database(UCD) in JSON format. This database is created as a few files under `tools/ucd-tool/data/VERSION/` directory.
+
+For this, you need the tool [ucd-json](https://github.com/hardboiled65/ucd-json).
+
+Once you run `tools/ucd-tool/gen-json-data.py` script, the tool will create database files in JSON format from plain text file format.
+
+_These files must be committed._
+
 
 ## Testing
 

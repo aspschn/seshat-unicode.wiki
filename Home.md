@@ -1,1 +1,1 @@
-Welcome to the seshat-unicode wiki!
+Welcome to the Seshat wiki!
